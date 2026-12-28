@@ -1,0 +1,19 @@
+table,rows,columns,missing_cells,missing_pct,date_ranges
+ap_invoices,1720,11,1410,7.452,invoice_date: 2023-07-02 to 2025-06-30 | due_date: 2023-08-01 to 2025-08-29
+ap_payments,1743,7,0,0.0,payment_date: 2023-07-02 to 2025-06-30
+ar_ledger,48144,8,3498,0.908,invoice_date: 2023-07-01 to 2025-06-27 | due_date: 2023-07-31 to 2025-08-26 | settlement_date: 2023-07-02 to 2025-06-30
+budget,792,4,0,0.0,period: 2023-07-01 to 2025-06-01
+chart_of_accounts,43,5,0,0.0,
+cost_centres,13,4,0,0.0,
+customers,1400,9,0,0.0,onboarded_date: 2011-01-12 to 2024-11-08
+gl_transactions,102003,10,0,0.0,transaction_date: 2023-07-01 to 2025-06-30 | period: 2023-07-01 to 2025-06-01
+listing_fees,1392,4,0,0.0,period: 2023-07-01 to 2025-04-01
+products,23,7,0,0.0,
+purchase_orders,326,9,0,0.0,order_date: 2023-07-06 to 2025-06-26 | expected_date: 2023-08-04 to 2025-08-19 | received_date: 2023-08-15 to 2025-08-31
+rep_visits,9400,5,0,0.0,visit_date: 2023-07-01 to 2025-06-29
+reps,18,5,0,0.0,hire_date: 2015-01-11 to 2022-08-02
+sales_lines,168172,8,0,0.0,
+sales_orders,48144,7,0,0.0,order_date: 2023-07-01 to 2025-06-27 | delivery_date: 2023-07-02 to 2025-07-02
+stock_on_hand,1104,5,0,0.0,snapshot_date: 2023-07-31 to 2025-06-30
+trade_promotions,640,7,0,0.0,start_date: 2023-07-02 to 2025-05-27 | end_date: 2023-07-19 to 2025-07-08
+vendors,74,6,0,0.0,onboarded_date: 2011-09-25 to 2022-10-15
